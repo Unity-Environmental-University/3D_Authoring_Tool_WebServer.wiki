@@ -4,7 +4,7 @@
 
 | Directory | Description |
 | :--- |  :--- |
-| _UI images |  |
+| _UI images | Some unity college / project logos, and a menu prefab and a "openWebPage" script. <br /> <details> <summary>Assets</summary> ![](https://i.imgur.com/kH7Rt9c.png) </details> <br /> <details> <summary>Menu Prefab</summary> ![](https://i.imgur.com/0NUqnzD.png) </details> |
 | AudioClips | |
 | Environment | | 
 | Interactions | |
