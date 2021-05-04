@@ -27,7 +27,7 @@
 | Directory | Description | Preview |
 | :--- |  :--- |  :--- |
 | Animals | Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
-| Authoring | Lorem Ipsum <details><summary>Elements</summary>![](https://i.imgur.com/8YpFKUA.png)</details><details><summary>Movable</summary>![](https://i.imgur.com/tZTIgZm.png)</details><details><summary>UI</summary>![](https://i.imgur.com/OeBlxRu.png) <br>Animations ![](https://i.imgur.com/S6nvqfb.png) <br>Prefabs ![](https://i.imgur.com/PRfKREm.png)</details>|![](https://i.imgur.com/XZ37vtw.png)|
+| Authoring | Lorem Ipsum <details><summary>Elements</summary>![](https://i.imgur.com/8YpFKUA.png)</details><details><summary>Movable</summary>![](https://i.imgur.com/tZTIgZm.png)</details><details><summary>UI</summary>![](https://i.imgur.com/OeBlxRu.png) <br>Animations<br> ![](https://i.imgur.com/S6nvqfb.png) <br>Prefabs<br> ![](https://i.imgur.com/PRfKREm.png)</details>|![](https://i.imgur.com/XZ37vtw.png)|
 | Interactions | Lorem Ipsum |![](https://i.imgur.com/ZPTfy8K.png)|
 | Player | Lorem Ipsum |![](https://i.imgur.com/u3dAl6M.png)|
 | Scrutiny | Lorem Ipsum |![](https://i.imgur.com/a6Rvj07.png)|
