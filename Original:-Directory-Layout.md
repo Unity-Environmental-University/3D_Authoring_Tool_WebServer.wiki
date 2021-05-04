@@ -14,8 +14,7 @@
 | Presets | |
 | Resources | |
 
-| Scenes | 
-All Scene related content including LightBaking, Scrutiny, etc 
+| Scenes | All Scene related content including LightBaking, Scrutiny, etc 
 <details> 
 <summary>Scenes</summary> 
 ![](https://media.discordapp.net/attachments/834462866408996864/837596335166980126/unknown.png)
