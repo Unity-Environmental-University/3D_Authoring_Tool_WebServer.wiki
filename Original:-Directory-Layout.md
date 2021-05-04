@@ -26,15 +26,13 @@
 https://i.imgur.com/NVIcvnE.png
 | Directory | Description | Preview|
 | :--- |  :--- |  :--- |
-| Animals||![](https://i.imgur.com/Bkxynon.png)|
-| Authoring|
-test | 
-test 2|
-| Interactions| | |
-| Player| | |
-| Scrutiny| | |
-| Underwater| | |
-| Utils| | |
-| Web| | |
+| Animals| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Authoring| Lorem Ipsum ||
+| Interactions| Lorem Ipsum | |
+| Player| Lorem Ipsum | |
+| Scrutiny| Lorem Ipsum | |
+| Underwater| Lorem Ipsum | |
+| Utils| Lorem Ipsum | |
+| Web| Lorem Ipsum | |
 
 # Packages
