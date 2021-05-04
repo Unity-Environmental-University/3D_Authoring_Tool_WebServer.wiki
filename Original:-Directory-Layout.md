@@ -13,8 +13,7 @@
 | Plugins | |
 | Presets | |
 | Resources | |
-| Scenes | 
-All Scene related content including LightBaking, Scrutiny, etc <details> <summary>Scenes</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837596335166980126/unknown.png)</details>|
+| Scenes | All Scene related content including LightBaking, Scrutiny, etc <details> <summary>Scenes</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837596335166980126/unknown.png)</details>|
 | Scripts | Scripts related content including Animals, Interactions, etc <details> <summary>Image</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837596853905129503/unknown.png) </details>|
 | Settings | All C# Setting files <details> <summary>Image</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837597447232421888/unknown.png) </details>|
 | Shaders | Shader related files like C#, ShaderGraphs, and .shader files|
