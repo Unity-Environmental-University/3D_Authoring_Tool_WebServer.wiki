@@ -26,7 +26,7 @@
 https://i.imgur.com/NVIcvnE.png
 | Directory | Description | Preview|
 | :--- |  :--- |  :--- |
-| Animals||https://i.imgur.com/Bkxynon.png|
+| Animals||![](https://i.imgur.com/Bkxynon.png)|
 | Authoring| | |
 | Interactions| | |
 | Player| | |
