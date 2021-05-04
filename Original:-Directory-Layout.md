@@ -24,15 +24,15 @@
 
 # Scripts
 https://i.imgur.com/NVIcvnE.png
-| Directory | Description | Preview|
+| Directory | Description | Preview |
 | :--- |  :--- |  :--- |
 | Animals| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
-| Authoring| Lorem Ipsum ||
-| Interactions| Lorem Ipsum | |
-| Player| Lorem Ipsum | |
-| Scrutiny| Lorem Ipsum | |
-| Underwater| Lorem Ipsum | |
-| Utils| Lorem Ipsum | |
-| Web| Lorem Ipsum | |
+| Authoring| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Interactions| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Player| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Scrutiny| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Underwater| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Utils| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
+| Web| Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
 
 # Packages
