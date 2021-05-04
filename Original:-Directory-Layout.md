@@ -22,14 +22,14 @@
 | Utils| |
 
 # Scripts
-1. ![](https://i.imgur.com/NVIcvnE.png)
-2. Animals
-3. Authoring
-4. Interactions
-5. Player
-6. Scrutiny
-7. Underwater
-8. Utils
-9. Web
+![](https://i.imgur.com/NVIcvnE.png)
+1. Animals
+2. Authoring
+3. Interactions
+4. Player
+5. Scrutiny
+6. Underwater
+7. Utils
+8. Web
 
 # Packages
