@@ -23,7 +23,7 @@
 
 
 # Scripts
-https://i.imgur.com/NVIcvnE.png
+![](https://i.imgur.com/NVIcvnE.png)
 | Directory | Description | Preview |
 | :--- |  :--- |  :--- |
 | Animals | Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
