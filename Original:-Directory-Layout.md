@@ -22,7 +22,7 @@
 | Utils| |
 
 # Scripts
-⋅⋅*Scripts Folder
+..*Scripts Folder
 ⋅⋅⋅https://i.imgur.com/NVIcvnE.png
 
 # Packages
