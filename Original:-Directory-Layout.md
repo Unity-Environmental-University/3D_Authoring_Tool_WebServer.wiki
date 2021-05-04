@@ -22,7 +22,7 @@
 | Utils| |
 
 # Scripts
-1. https://i.imgur.com/NVIcvnE.png
+1. ![](https://i.imgur.com/NVIcvnE.png)
 2. Animals
 3. Authoring
 4. Interactions
