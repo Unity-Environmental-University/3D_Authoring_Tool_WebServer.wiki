@@ -27,7 +27,7 @@
 | Directory | Description | Preview |
 | :--- |  :--- |  :--- |
 | Animals | Lorem Ipsum |![](https://i.imgur.com/Bkxynon.png)|
-| Authoring | Lorem Ipsum |![](https://i.imgur.com/XZ37vtw.png)|
+| Authoring | Lorem Ipsum <br> <details> <summary>Elements</summary> ![](https://i.imgur.com/8YpFKUA.png) </details>|![](https://i.imgur.com/XZ37vtw.png)|
 | Interactions | Lorem Ipsum |![](https://i.imgur.com/ZPTfy8K.png)|
 | Player | Lorem Ipsum |![](https://i.imgur.com/u3dAl6M.png)|
 | Scrutiny | Lorem Ipsum |![](https://i.imgur.com/a6Rvj07.png)|
