@@ -9,15 +9,15 @@
 | Environment | Resources and prefabs relating to use in a scene... <details><summary>Assets</summary> ![](https://i.imgur.com/f6gs1Dw.png) ![](https://i.imgur.com/QacOrxp.png) ![](https://i.imgur.com/RqoYkej.png) </details> | 
 | Interactions | Resources and prefabs relating to some objects that can be interacted with (Annotations, Doors, Spot (Noted Location) <details><summary>Assets</summary> ![](https://i.imgur.com/H05pC5l.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130915271737464/unknown.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130958082080828/unknown.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130984125431808/unknown.png) </details> |
 | Models | Various models manually imported for use in authoring the scenes. <details> <summary>Image</summary> ![](https://i.imgur.com/7UY3tdf.png) </details> |
-| Player |  |
-| Plugins | |
-| Presets | |
+| Player | Scrutiny Player Controller <details> <summary>Image</summary> ![](https://i.imgur.com/YXs77ip.png) </details> |
+| Plugins | <details> <summary>Image</summary> ![](https://i.imgur.com/5YFizo2.png) </details> |
+| Presets |  |
 | Resources | |
 | Scenes | All Scene related content including LightBaking, Scrutiny, etc <details> <summary>Scenes</summary> ![](https://i.imgur.com/CKlomkZ.png) </details>|
 | Scripts | Scripts related content including Animals, Interactions, etc <details> <summary>Script Folders</summary> ![](https://i.imgur.com/NVIcvnE.png)</details>|
 | Settings | All C# Setting files <details> <summary>Image</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837597447232421888/unknown.png) </details>|
-| Shaders | Shader related files like C#, ShaderGraphs, and .shader files ![](https://i.imgur.com/wC8GL2y.png)|
-| TextMesh Pro | TMP Documentation and Assets (Shaders, Fonts, Sprites) ![](https://i.imgur.com/1MZpgsg.png) <details> <summary>Documentation ![](https://i.imgur.com/TMfWYEv.png)</summary> </details><details> <summary>Fonts ![](https://i.imgur.com/OCM5RKU.png)</summary> </details><details> <summary>Resources ![](https://i.imgur.com/z0LjEZE.png)</summary> </details><details> <summary>Sprites ![](https://i.imgur.com/SknjsHG.png)</summary> </details>|
+| Shaders | Shader related files like C#, ShaderGraphs, and .shader files ![](https://i.imgur.com/wC8GL2y.png) |
+| TextMesh Pro | TMP Documentation and Assets (Shaders, Fonts, Sprites) ![](https://i.imgur.com/1MZpgsg.png) <details> <summary>Documentation</summary> ![](https://i.imgur.com/TMfWYEv.png)</summary> </details><details> <summary>Fonts ![](https://i.imgur.com/OCM5RKU.png)</summary> </details><details> <summary>Resources ![](https://i.imgur.com/z0LjEZE.png)</summary> </details><details> <summary>Sprites ![](https://i.imgur.com/SknjsHG.png)</summary> </details> |
 | Unity-UI-Rounded-Corners | Rounded UI Corners Assets ![](https://i.imgur.com/bHmIQ1G.png)|
 | Utils| |
 
