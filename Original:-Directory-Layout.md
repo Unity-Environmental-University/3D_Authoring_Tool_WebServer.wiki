@@ -8,7 +8,7 @@
 | AudioClips | Ambient, Animals, and Util related audio files. (wav, mp3) <details><summary>Assets</summary> ![](https://i.imgur.com/E3l407B.png) ![](https://i.imgur.com/3tHXOT9.png) </details> |
 | Environment | Resources and prefabs relating to use in a scene... <details><summary>Assets</summary> ![](https://i.imgur.com/f6gs1Dw.png) ![](https://i.imgur.com/QacOrxp.png) ![](https://i.imgur.com/RqoYkej.png) </details> | 
 | Interactions | Resources and prefabs relating to some objects that can be interacted with (Annotations, Doors, Spot (Noted Location) <details><summary>Assets</summary> ![](https://i.imgur.com/H05pC5l.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130915271737464/unknown.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130958082080828/unknown.png) ![](https://cdn.discordapp.com/attachments/834462866408996864/839130984125431808/unknown.png) </details> |
-| Models | Various models with prefabs setup to be used as exhibit drop-ins. | <details> <summary>Image</summary> ![](https://i.imgur.com/7UY3tdf.png) </details> |
+| Models | Various models with prefabs setup to be used as exhibit drop-ins. <details> <summary>Image</summary> ![](https://i.imgur.com/7UY3tdf.png) </details> |
 | Player | Scrutiny Player Controller <details> <summary>Image</summary> ![](https://i.imgur.com/YXs77ip.png) </details> |
 | Plugins | Has one plugin for getting url with webGL. <details> <summary>Image</summary> ![](https://i.imgur.com/5YFizo2.png) </details> |
 | Presets | Has presets for audio, textures, and directional light. <details> <summary>Image</summary> ![](https://i.imgur.com/dWYJlLN.png) ![](https://i.imgur.com/altzjWR.png) </details> |
