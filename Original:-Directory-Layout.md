@@ -34,6 +34,7 @@
 | Tree/PhylogeneticTree_Seals | A PhyloTree prefab setup already for use with a set of seal species. | <details><summary>Image</summary> ![](https://i.imgur.com/iQkk4d8.png) </details> |
 | Tree/PhylogeneticTree_Whales | A PhyloTree prefab setup already for use with a set of whale species. | <details><summary>Image</summary> ![](https://i.imgur.com/iQkk4d8.png) </details> |
 | Water/WaterSurface | Prefab for a square water surface (water shader on a mesh plane setup) | <details><summary>Image</summary> ![](https://i.imgur.com/6Gdx33U.png) </details> |
+| Water/UnderwaterBubbles | Vfx for animated underwater bubbling. | <details><summary>Image</summary> ![](https://i.imgur.com/1PAD1FC.png) </details> |
 
 # Interactions
 
