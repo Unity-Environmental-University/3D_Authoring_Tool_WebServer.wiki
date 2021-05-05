@@ -58,7 +58,10 @@
 | Manatee | Manatee exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Gv4OBim.png)</details> | 
 | KillerWhale | KillerWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Rglnd3u.png)</details> | 
 | PolarBear | PolarBear exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/YiPF4DM.png)</details> | 
-| RightWhale | RightWhaleexhibit. | <details><summary>Image</summary>![](https://i.imgur.com/w0IjrwL.png)</details> | 
+| RightWhale | RightWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/w0IjrwL.png)</details> | 
+| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png
+)</details> | 
+
 
 # Scenes
 
