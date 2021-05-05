@@ -33,7 +33,7 @@
 | Tree/PhylogeneticTree | A prefab setup with some models to pickup and interact with a phylogenic tree exercise. | <details><summary>Image</summary> ![](https://i.imgur.com/3BXXexc.png) </details> |
 | Tree/PhylogeneticTree_Seals | A PhyloTree prefab setup already for use with a set of seal species. | <details><summary>Image</summary> ![](https://i.imgur.com/iQkk4d8.png) </details> |
 | Tree/PhylogeneticTree_Whales | A PhyloTree prefab setup already for use with a set of whale species. | <details><summary>Image</summary> ![](https://i.imgur.com/iQkk4d8.png) </details> |
-| Water/WaterSurface | Prefab for  | <details><summary>Image</summary> ![](https://i.imgur.com/iQkk4d8.png) </details> |
+| Water/WaterSurface | Prefab for a square water surface (water shader on a mesh plane setup) | <details><summary>Image</summary> ![](https://i.imgur.com/6Gdx33U.png) </details> |
 
 # Interactions
 
