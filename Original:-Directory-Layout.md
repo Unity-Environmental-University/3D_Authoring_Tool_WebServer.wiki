@@ -49,7 +49,14 @@
 
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
-| | | |
+| CommonDolphin | Dolphin model with human scale reference. | <details><summary>Image</summary>![](https://i.imgur.com/xOW4bLe.png)</details> |
+| Dolphin_MarinePavillion | Dolphin group with human scale reference. | <details><summary>Image</summary>![](https://i.imgur.com/xOW4bLe.png)</details> |
+| FinWhale | Whale model with human scale ref. | <details><summary>Image</summary>![](https://i.imgur.com/gghRcZq.png)</details> | 
+| HarborSeal | Seal exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/V4BzgPV.png)</details> | 
+| HarpSeal | Seal exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/cBZZsXU.png)</details> | 
+| HumpbackWhale | Whale exhibit. (With quite a bit of associated assets) | <details><summary>Image</summary>![](https://i.imgur.com/oTMBReo.png)</details> | 
+| Manatee | Manatee exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Gv4OBim.png)</details> | 
+| Manatee | Manatee exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Gv4OBim.png)</details> | 
 
 # Scenes
 
