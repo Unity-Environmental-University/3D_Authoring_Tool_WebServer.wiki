@@ -10,6 +10,7 @@ MonoBehavior:
 * FPSWalkerEnhanced
 * FreeRotatable
 * Highlight
+* Instructions_PC
 
 Authoring_UI_Section:
 * AnnotationsEdit_UI
@@ -39,3 +40,5 @@ Thirdparty:
 * FlyCamera
 * GerstnerDisplace
 * HumpBackWhale
+* ImageWithIndependentRoundedCorners
+* ImageWithRoundedCorners
