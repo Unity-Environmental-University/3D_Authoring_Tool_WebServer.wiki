@@ -1,4 +1,4 @@
-Editor:
+Editor:  
 * 
 
 MonoBehavior:  
@@ -6,6 +6,8 @@ MonoBehavior:
 * Authoring_UI
 * Authoring_UI_Section
 * Desktop_UI
+* Door
+* FPSWalkerEnhanced
 
 Authoring_UI_Section:
 * AnnotationsEdit_UI
@@ -24,3 +26,4 @@ Thirdparty:
 * BezierSplineInspector
 * CausticsController
 * Displace
+* FlyCamera
