@@ -56,7 +56,9 @@
 | HarpSeal | Seal exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/cBZZsXU.png)</details> | 
 | HumpbackWhale | Whale exhibit. (With quite a bit of associated assets) | <details><summary>Image</summary>![](https://i.imgur.com/oTMBReo.png)</details> | 
 | Manatee | Manatee exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Gv4OBim.png)</details> | 
-| Manatee | Manatee exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Gv4OBim.png)</details> | 
+| KillerWhale | KillerWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Rglnd3u.png)</details> | 
+| PolarBear | PolarBear exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/YiPF4DM.png)</details> | 
+| RightWhale | RightWhaleexhibit. | <details><summary>Image</summary>![](https://i.imgur.com/w0IjrwL.png)</details> | 
 
 # Scenes
 
@@ -69,11 +71,13 @@
 | :--- |  :--- |  :--- |
 | Animals | Animal related Scripts like Patrolling <details><summary>Image</summary>![](https://i.imgur.com/Bkxynon.png)</details> ||
 | Authoring | Authoring Tool Scripts (Scrutiny, Position/Rotation tools, and UI related Scripts) <details><summary>Image</summary>![](https://i.imgur.com/XZ37vtw.png)</details>|<details><summary>Elements</summary>![](https://i.imgur.com/8YpFKUA.png)</details><details><summary>Movable</summary>![](https://i.imgur.com/tZTIgZm.png)</details><details><summary>UI</summary>![](https://i.imgur.com/OeBlxRu.png) <br>Animations<br> ![](https://i.imgur.com/S6nvqfb.png) <br>Prefabs<br> ![](https://i.imgur.com/PRfKREm.png)</details>|
-| Interactions | Lorem Ipsum <details><summary>Image</summary>![](https://i.imgur.com/ZPTfy8K.png)</details>||
-| Player | Lorem Ipsum <details><summary>Image</summary>|![](https://i.imgur.com/u3dAl6M.png)</details>|
-| Scrutiny | Lorem Ipsum |![](https://i.imgur.com/a6Rvj07.png)|
-| Underwater | Lorem Ipsum |![](https://i.imgur.com/JctRX0h.png)|
-| Utils | Lorem Ipsum |![](https://i.imgur.com/cQf4ma0.png)|
-| Web | Lorem Ipsum |![](https://i.imgur.com/tCOjXrs.png)|
+| Interactions | Scripts for interactions (Clickables, Grabbables, Doors) <details><summary>Image</summary>![](https://i.imgur.com/ZPTfy8K.png)</details>|<details><summary>Annotations</summary>![](https://i.imgur.com/77wSCnl.png)</details><details><summary>Clickables</summary>![](https://i.imgur.com/oWFIGEZ.png)</details><details><summary>Doors</summary>![](https://i.imgur.com/8w3DG9X.png)</details><details><summary>Grabbables</summary>![](https://i.imgur.com/eZmKQtk.png)</details><details><summary>Slots</summary>![](https://i.imgur.com/rT89zFg.png)</details>|
+| Player | Player Scripts <details><summary>Image</summary>![](https://i.imgur.com/Uc2P41N.png)</details>|<details><summary>PC_Player</summary>|![](https://i.imgur.com/3kCZxmM.png)</details>|
+| Scrutiny | Scrutiny Library and Manager Scripts <details><summary>Image</summary>![](https://i.imgur.com/Hsk5Ed2.png)</details>||
+| Underwater | Water Related Scripts <details><summary>Image</summary>![](https://i.imgur.com/964uI8l.png)</details>||
+| Utils | Miscellaneous Scripts <details><summary>Image</summary>![](https://i.imgur.com/cQf4ma0.png) </details>|
+<details><summary>Highlights</summary>![](https://i.imgur.com/K7sU85C.png) </details>
+<details><summary>JsonDotNet</summary>![](https://i.imgur.com/i7JpFWe.png) ![](https://i.imgur.com/jJ52Mwx.png) ![](https://i.imgur.com/KGjJwyU.png) ![](https://i.imgur.com/vkHGfP1.png)</details> <details><summary>PrefabLightMapping</summary>![](https://i.imgur.com/JMjoznK.png) </details> <details><summary>ScrutinyJson</summary>![](https://i.imgur.com/4V7h6Yr.png) </details> <details><summary>String</summary>![](https://i.imgur.com/Ry1zfcg.png) </details>|
+| Web | Web Related Scripts (Scrutiny Parse Client) <details><summary>Image</summary>![](https://i.imgur.com/5U87E4h.png) </details>||
 
 # Packages
