@@ -11,6 +11,9 @@ MonoBehavior:
 * FreeRotatable
 * Highlight
 * Instructions_PC
+* Movable
+* Patrol
+* PC_Grabbable
 
 Authoring_UI_Section:
 * AnnotationsEdit_UI
@@ -19,10 +22,15 @@ Authoring_UI_Section:
 Highlight:
 * Highlight_MovableModel
 
+Movable:
+* MovableAnnotation
+* MovableModel
+
 PC_Grabbable:
 * Grabbable_PC_Annotation
 * Grabbable_PC_Slot
 * Grabbable_PC_SlotItem
+* PC_Clickable
 
 Scrutiny_Annotation:
 * Annotation_Animation
@@ -42,3 +50,8 @@ Thirdparty:
 * HumpBackWhale
 * ImageWithIndependentRoundedCorners
 * ImageWithRoundedCorners
+* Line
+* LineInspector
+* MeshContainer
+* openWebPage
+
