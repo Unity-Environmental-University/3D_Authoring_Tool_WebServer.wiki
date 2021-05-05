@@ -41,7 +41,9 @@
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
 | AnnotationAnimation | Annotation prefab for playable animations. | <details><summary>Image</summary>![](https://i.imgur.com/93EL22O.png)</details> |
-| AnnotationAnimation | Annotation prefab for playable animations. | <details><summary>Image</summary>![](https://i.imgur.com/93EL22O.png)</details> |
+| AnnotationAudio | Annotation prefab for playable audio. | <details><summary>Image</summary>![](https://i.imgur.com/IKIoOBm.png)</details> |
+| RoomDoor | Door than can be opened and closed. | <details><summary>Image</summary>![](https://i.imgur.com/w0QjjKf.png)</details> |
+| Spot | Prefab that contains a trigger indicating a "spot" and a name panel for it. | <details><summary>Image</summary>![](https://i.imgur.com/vAX6gcd.png)</details> |
 
 # Models
 
