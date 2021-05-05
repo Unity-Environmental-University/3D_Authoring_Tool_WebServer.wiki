@@ -12,14 +12,18 @@
 | Player | Scrutiny Player Controller <details> <summary>Image</summary> ![](https://i.imgur.com/YXs77ip.png) </details> |
 | Plugins | Has one plugin for getting url with webGL. <details> <summary>Image</summary> ![](https://i.imgur.com/5YFizo2.png) </details> |
 | Presets | Has presets for audio, textures, and directional light. <details> <summary>Image</summary> ![](https://i.imgur.com/dWYJlLN.png) ![](https://i.imgur.com/altzjWR.png) </details> |
-| Resources | |
+| Resources | Seems to have early testing object serialization (jsons), and a movable object widget. <details> <summary>Image</summary> ![](https://i.imgur.com/vJLydRg.png) ![](https://i.imgur.com/3wD34MU.png) ![](https://i.imgur.com/WXs2GSA.png) </details> |
 | Scenes | All Scene related content including LightBaking, Scrutiny, etc <details> <summary>Scenes</summary> ![](https://i.imgur.com/CKlomkZ.png) </details>|
 | Scripts | Scripts related content including Animals, Interactions, etc <details> <summary>Script Folders</summary> ![](https://i.imgur.com/NVIcvnE.png)</details>|
 | Settings | All C# Setting files <details> <summary>Image</summary> ![](https://media.discordapp.net/attachments/834462866408996864/837597447232421888/unknown.png) </details>|
 | Shaders | Shader related files like C#, ShaderGraphs, and .shader files <details> <summary>Image </summary>![](https://i.imgur.com/2eHjiDL.png)</details>| 
-| TextMesh Pro | TMP Documentation and Assets (Shaders, Fonts, Sprites) ![](https://i.imgur.com/1MZpgsg.png) <details> <summary>Documentation </summary> ![](https://i.imgur.com/TMfWYEv.png)</details><details> <summary>Fonts </summary> ![](https://i.imgur.com/OCM5RKU.png)</details><details> <summary>Resources </summary> ![](https://i.imgur.com/z0LjEZE.png)</details><details> <summary>Sprites </summary> ![](https://i.imgur.com/SknjsHG.png)</details>|
-| Unity-UI-Rounded-Corners | Rounded UI Corners Assets ![](https://i.imgur.com/bHmIQ1G.png)|
+| TextMesh Pro | TMP Documentation and Assets (Shaders, Fonts, Sprites) <details> <summary>Main Directory (TextMesh Pro) </summary> ![](https://i.imgur.com/1MZpgsg.png)</details> <details> <summary>Documentation </summary> ![](https://i.imgur.com/TMfWYEv.png)</details><details> <summary>Fonts </summary> ![](https://i.imgur.com/OCM5RKU.png)</details><details> <summary>Resources </summary> ![](https://i.imgur.com/z0LjEZE.png)</details><details> <summary>Sprites </summary> ![](https://i.imgur.com/SknjsHG.png)</details>|
+| Unity-UI-Rounded-Corners | Rounded UI Corners Assets <details> <summary>Image </summary>![](https://i.imgur.com/bHmIQ1G.png)</details>|
 | Utils | Miscellaneous Assets <details> <summary>Image </summary>![](https://i.imgur.com/QuaNsmr.png)</details>|
+
+# Environment
+
+# Interactions
 
 # Models
 
