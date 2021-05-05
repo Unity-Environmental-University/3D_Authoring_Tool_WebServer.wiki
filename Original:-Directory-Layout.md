@@ -69,7 +69,7 @@
 
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
-| | | |
+|  | | <details><summary></summary></details> |
 
 # Scripts
 | Directory | Description | Sub Directories|
