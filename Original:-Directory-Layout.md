@@ -59,8 +59,10 @@
 | KillerWhale | KillerWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Rglnd3u.png)</details> | 
 | PolarBear | PolarBear exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/YiPF4DM.png)</details> | 
 | RightWhale | RightWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/w0IjrwL.png)</details> | 
-| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png
-)</details> | 
+| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
+| Sealion2 | Another sealion exhibit. (Seems to have proper shader) | <details><summary>Image</summary>![](https://i.imgur.com/DQ8IdNe.png)</details> | 
+| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
+| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
 
 
 # Scenes
@@ -78,9 +80,7 @@
 | Player | Player Scripts <details><summary>Image</summary>![](https://i.imgur.com/Uc2P41N.png)</details>|<details><summary>PC_Player</summary>|![](https://i.imgur.com/3kCZxmM.png)</details>|
 | Scrutiny | Scrutiny Library and Manager Scripts <details><summary>Image</summary>![](https://i.imgur.com/Hsk5Ed2.png)</details>||
 | Underwater | Water Related Scripts <details><summary>Image</summary>![](https://i.imgur.com/964uI8l.png)</details>||
-| Utils | Miscellaneous Scripts <details><summary>Image</summary>![](https://i.imgur.com/cQf4ma0.png) </details>|
-<details><summary>Highlights</summary>![](https://i.imgur.com/K7sU85C.png) </details>
-<details><summary>JsonDotNet</summary>![](https://i.imgur.com/i7JpFWe.png) ![](https://i.imgur.com/jJ52Mwx.png) ![](https://i.imgur.com/KGjJwyU.png) ![](https://i.imgur.com/vkHGfP1.png)</details> <details><summary>PrefabLightMapping</summary>![](https://i.imgur.com/JMjoznK.png) </details> <details><summary>ScrutinyJson</summary>![](https://i.imgur.com/4V7h6Yr.png) </details> <details><summary>String</summary>![](https://i.imgur.com/Ry1zfcg.png) </details>|
+| Utils | Miscellaneous Scripts <details><summary>Image</summary>![](https://i.imgur.com/cQf4ma0.png) </details>| <details><summary>Highlights</summary>![](https://i.imgur.com/K7sU85C.png) </details> <details><summary>JsonDotNet</summary>![](https://i.imgur.com/i7JpFWe.png) ![](https://i.imgur.com/jJ52Mwx.png) ![](https://i.imgur.com/KGjJwyU.png) ![](https://i.imgur.com/vkHGfP1.png)</details> <details><summary>PrefabLightMapping</summary>![](https://i.imgur.com/JMjoznK.png) </details> <details><summary>ScrutinyJson</summary>![](https://i.imgur.com/4V7h6Yr.png) </details> <details><summary>String</summary>![](https://i.imgur.com/Ry1zfcg.png) </details>|
 | Web | Web Related Scripts (Scrutiny Parse Client) <details><summary>Image</summary>![](https://i.imgur.com/5U87E4h.png) </details>||
 
 # Packages
