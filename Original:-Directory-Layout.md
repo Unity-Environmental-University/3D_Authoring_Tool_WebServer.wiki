@@ -61,8 +61,8 @@
 | RightWhale | RightWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/w0IjrwL.png)</details> | 
 | Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
 | Sealion2 | Another sealion exhibit. (Seems to have proper shader) | <details><summary>Image</summary>![](https://i.imgur.com/DQ8IdNe.png)</details> | 
-| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
-| Sealion | Sealion exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/rEDRp4l.png)</details> | 
+| SpermWhale | SpermWhale exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/ZpWjiQY.png)</details> | 
+| Walrus | Walrus exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/Znw408Q.png)</details> | 
 
 
 # Scenes
