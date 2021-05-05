@@ -69,7 +69,11 @@
 
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
-|  | | <details><summary>Image</summary></details> |
+| Marine2Rooms | A two room setup filled with marine exhibits. | <details><summary>Image</summary>![](https://i.imgur.com/TjY4bEw.png)</details> |
+| MarinePavillion | A one room marine exhibit. | <details><summary>Image</summary>![](https://i.imgur.com/tjL7Kgu.png)</details> |
+| ParseTest | Scene to test serialization with scrutiny parse client (REST client). Server communication testing.  | <details><summary>Image</summary>![](https://i.imgur.com/42qjjPQ.png)</details> |
+| ScreenshotScene | Used to capture models in top or side profile. | <details><summary>Image</summary>![](https://i.imgur.com/Efr0WCz.png)</details> |
+| Scrutiny | The scene that acts as the main web client interface. | <details><summary>Image</summary>![](https://i.imgur.com/AzR7Ijj.png)</details> |
 
 # Scripts
 | Directory | Description | Sub Directories|
