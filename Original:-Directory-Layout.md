@@ -25,7 +25,11 @@
 
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
-| | | |
+| TriggerArea | General area highlight. | <details><summary>Image</summary> ![](https://i.imgur.com/QMNv1Y2.png) </details> |
+| HumanScale | A fbx wooden doll model. | <details><summary>Image</summary> ![](https://i.imgur.com/AUmQGgB.png) </details> |
+| NamePanel | A regular exhibit panel. | <details><summary>Image</summary> ![](https://i.imgur.com/vpa3tZe.png) </details> |
+| Pavillion | A hexagonal scene area for exhibits. | <details><summary>Image</summary> ![](https://i.imgur.com/ilydbkn.png) </details> |
+| FbxGlasses | A model for scuba face gear. | <details><summary>Image</summary> ![](https://i.imgur.com/L2rP33H.png) </details> |
 
 # Interactions
 
