@@ -40,7 +40,8 @@
 
 | Directory | Description | Preview |
 | :--- | :--- | :--- |
-| | | |
+| AnnotationAnimation | Annotation prefab for playable animations. | <details><summary>Image</summary>![](https://i.imgur.com/93EL22O.png)</details> |
+| AnnotationAnimation | Annotation prefab for playable animations. | <details><summary>Image</summary>![](https://i.imgur.com/93EL22O.png)</details> |
 
 # Models
 
