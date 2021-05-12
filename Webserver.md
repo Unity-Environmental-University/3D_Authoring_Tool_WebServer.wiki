@@ -28,6 +28,7 @@
 | Name | Link |
 | :-- | :-- |
 | Server Guide | http://docs.parseplatform.org/parse-server/guide/ |
+| JS Guide | https://docs.parseplatform.org/js/guide/ |
 | Server Development | https://docs.parseplatform.org/parse-server/guide/#development-guide |
 | JS: Handling files/binary content | https://docs.parseplatform.org/js/guide/#files | 
 | Parse Server Example | https://github.com/parse-community/parse-server-example | 
