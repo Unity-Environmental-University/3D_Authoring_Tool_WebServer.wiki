@@ -1,5 +1,15 @@
 # Current Implementation
 
+## Object Classes
+
+| Name | Description |
+| :-- | :-- |
+| AnnotationFrame | (Not used) |
+| Models | (Not used yet) Created for storing model content eventually (most likely as a compressed package). |
+| Scene | All saved scene information serialized as jsons. |
+| Session | A record of every online session that logged into the parse server. |
+| User | Stores user account entries. |
+
 ## POST Commands
 
 | Subdirectory | Description |  
