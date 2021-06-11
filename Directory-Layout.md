@@ -1,11 +1,34 @@
-![AsstsDir](https://i.imgur.com/gm61MT2.png)
+# Assets Directory:
+![AsstsDirImg](https://i.imgur.com/gm61MT2.png)
 
-## Project Directory (_Project):
+# Project (_Project):
 
 | Directory | Description |
 | :--- |  :--- |
-| Content |  | 
-| Prefabs |  | 
-| Preset |  | 
-| Scenes |  | 
-| Scripts |  | 
+| Content | All general raw assets to be used in prefabs or scenes. <details><summary>Image</summary> ![](https://i.imgur.com/QAWqHvc.png) </details> | 
+| Prefabs | All prefabs used in scenes. <details><summary>Image</summary> ![](https://i.imgur.com/KLYdo0v.png) </details> | 
+| Presets | Asset importing default presets, lighting and rendering presets, etc. <details><summary>Image</summary> ![](https://i.imgur.com/tZmjIfQ.png) </details> | 
+| Scenes | All scenes related to the project. <details><summary>Image</summary> ![](https://i.imgur.com/jDyr1dm.png) </details> | 
+| Scripts | All scripts related to the project. <details><summary>Image</summary> ![](https://i.imgur.com/EFk1WwB.png) </details> | 
+
+## Content:
+
+| Directory | Description |
+| :--- |  :--- |
+| Animations |  |
+| Audio | |
+| Materials | |
+| Models | |
+| Shaders | | 
+| Sprites | |
+| Terrains | |
+| Textures | |
+| UI | |
+
+## Prefabs:
+
+## Presets
+
+## Scenes:
+
+## Scripts:
