@@ -1,1 +1,9 @@
-todo
+![](https://i.imgur.com/2rZVVSw.png)
+![](https://i.imgur.com/DMvhn9w.png)
+![](https://i.imgur.com/oitWXVj.png)
+![](https://i.imgur.com/4y7HoWO.png)
+![](https://i.imgur.com/kIB1zMg.png)
+![](https://i.imgur.com/VruhsYb.png)
+![](https://i.imgur.com/k8oozve.png)
+![](https://i.imgur.com/vsODnSJ.png)
+![](https://i.imgur.com/XGQOpMj.png)
