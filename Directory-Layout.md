@@ -39,7 +39,11 @@ See: [Prefabs Page](https://github.com/Unity-College/3D_Authoring_Tool_WebServer
 
 | Name| Description |
 | :--- |  :--- |
-|  |  |
+| Marine2Rooms |  |
+| MarinePavilion|  |
+| ParseTest |  |
+| ScreenshotScene |  |
+| Scrutiny |  |
 
 ## Scripts:
 
