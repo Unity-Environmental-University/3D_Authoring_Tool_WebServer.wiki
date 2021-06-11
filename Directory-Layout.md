@@ -49,11 +49,11 @@ See: [Prefabs Page](https://github.com/Unity-College/3D_Authoring_Tool_WebServer
 
 | Name| Description |
 | :--- |  :--- |
-| Marine2Rooms |  |
-| MarinePavilion|  |
-| ParseTest |  |
-| ScreenshotScene |  |
-| Scrutiny |  |
+| Marine2Rooms | ![Image](https://i.imgur.com/dWiIclN.png) |
+| MarinePavilion| ![Image](https://i.imgur.com/9G3F7WB.png) |
+| ParseTest | ![Image](https://i.imgur.com/6CqskBu.png) |
+| ScreenshotScene | ![Image](https://i.imgur.com/0YUPlLg.png) |
+| Scrutiny | Room is generated, main scene loaded on application. ![Image](https://i.imgur.com/hPJ1YCV.png) |
 
 ## Scripts:
 
