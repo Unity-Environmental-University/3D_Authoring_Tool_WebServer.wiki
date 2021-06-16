@@ -35,6 +35,6 @@
 ![](https://i.imgur.com/eIApste.png)  
 ### AuthoringMenu_UI
 ![](https://i.imgur.com/viQVQuL.png)
-* Title
-* User
+* Title: ![](https://i.imgur.com/WJpEUSX.png)
+* User: ![](https://i.imgur.com/UJ2eHBQ.png)
 * Scroll View
