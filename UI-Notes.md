@@ -37,4 +37,13 @@
 ![](https://i.imgur.com/viQVQuL.png)
 * Title: ![](https://i.imgur.com/WJpEUSX.png)
 * User: ![](https://i.imgur.com/UJ2eHBQ.png)
-* Scroll View
+* Scroll View (depreciated): ![](https://i.imgur.com/vRsI4vg.png)
+* BackButton (depreciated): ![](https://i.imgur.com/x9cokqy.png)
+* NewRoomNameUI (depreciated): ![](https://i.imgur.com/FfPYpHm.png)
+* DeleteRoomUI (Currently not used): ![](https://i.imgur.com/FfPYpHm.png)
+* Scroll View: ![](https://i.imgur.com/zKtnxW0.png)
+* NewRoomNameUI: ![](https://i.imgur.com/VjzH8T7.png)
+* RoomSelectionInstructions: ![](https://i.imgur.com/q8N3COr.png)
+
+
+
