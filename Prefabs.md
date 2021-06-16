@@ -6,6 +6,6 @@
 | Exhibits | FinWhale | ![](https://i.imgur.com/xq3fs3p.png) |
 | Exhibits | HarborSeal | ![](https://i.imgur.com/cKC8Vkm.png) |
 | Exhibits | HarpSeal | ![](https://i.imgur.com/3kKayO3.png) | 
-| Exhibits | HumpbackWhale | ![](https://i.imgur.com/XfQuwfc.png）｜
+| Exhibits | HumpbackWhale | ![](https://i.imgur.com/XfQuwfc.png) |
 | Exhibits | KillerWhale | ![](https://i.imgur.com/DZkkz77.png) |
-| Exhibits | Manatee | ![]() |
+| Exhibits | Manatee | ![](https://i.imgur.com/WaUnzyZ.png) |
