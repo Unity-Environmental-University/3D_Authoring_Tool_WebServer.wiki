@@ -1,4 +1,4 @@
-#Canvas  
+# Canvas  
 ###The canvas holds all UI data inside the Scene  
 ![](https://i.imgur.com/gkoqpky.png)  
 ![](https://i.imgur.com/GM7pGm3.png)  
