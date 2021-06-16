@@ -44,6 +44,19 @@
 * Scroll View: ![](https://i.imgur.com/zKtnxW0.png)
 * NewRoomNameUI: ![](https://i.imgur.com/VjzH8T7.png)
 * RoomSelectionInstructions: ![](https://i.imgur.com/q8N3COr.png)
+### RoomEdit_UI
+* ![](https://i.imgur.com/rakHwMR.png)
+* ![](https://i.imgur.com/XC84YXl.png)
+* ![](https://i.imgur.com/s3MJGM8.png)
+* ![](https://i.imgur.com/8gjzqt4.png)
+* ![](https://i.imgur.com/fMNIX53.png)
+* ![](https://i.imgur.com/vuT462V.gif)
+### AnnotationsInstance: ![](https://i.imgur.com/Y6sXtHx.png)  
+### SendFeedback_Panel: ![](https://i.imgur.com/VwuZQ69.png)  
+### FeedbackButton(Currently not used): ![](https://i.imgur.com/kZyR1GI.png)  
+
+##LoadingPanel
+https://i.imgur.com/4mQSHRN.png
 
 
 
