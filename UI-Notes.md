@@ -55,7 +55,7 @@
 ### SendFeedback_Panel: ![](https://i.imgur.com/VwuZQ69.png)  
 ### FeedbackButton(Currently not used): ![](https://i.imgur.com/kZyR1GI.png)  
 
-##LoadingPanel
+## LoadingPanel
 https://i.imgur.com/4mQSHRN.png
 
 
