@@ -9,3 +9,5 @@
 | Exhibits | HumpbackWhale | ![](https://i.imgur.com/XfQuwfc.png) |
 | Exhibits | KillerWhale | ![](https://i.imgur.com/DZkkz77.png) |
 | Exhibits | Manatee | ![](https://i.imgur.com/WaUnzyZ.png) |
+| Exhibits | PolarBear | ![](https://i.imgur.com/4Vg0Bq2.png) |
+| Exhibits | RightWhale | ![](https://i.imgur.com/4Vg0Bq2.png) |
