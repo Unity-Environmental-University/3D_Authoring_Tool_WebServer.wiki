@@ -13,17 +13,19 @@
 
 ## Content:
 
-| Directory | Description |
-| :--- |  :--- |
-| Animations |  |
-| Audio | |
-| Materials | |
-| Models | |
-| Shaders | | 
-| Sprites | |
-| Terrains | |
-| Textures | |
-| UI | |
+Follows the convention went over in the Unity College Discord.
+
+| Directory | 
+| :--- | 
+| Animations |
+| Audio |
+| Materials |
+| Models |
+| Shaders | 
+| Sprites |
+| Terrains |
+| Textures |
+| UI |
 
 ## Prefabs:
 
