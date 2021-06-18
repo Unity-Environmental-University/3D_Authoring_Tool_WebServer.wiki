@@ -39,6 +39,7 @@ Contains all the singleton managers, base class, and web server interfacing for 
 | **JsonUtils** | Contains the json base classes used to represent the major authorable classes in serialized form, and utilities for handling json. |
 | **ParseClient** | Contains the static class interface used to handle http rest communication between the unity client and parse web server. |
 | **ScrutinyMono** | Base class for authorables and annotations. |
+| **User** | Container for retaining user information and saving the current scene. |
 
 ## Underwater  
 Not current used. Contains the underwater experience and water surface scripts.
