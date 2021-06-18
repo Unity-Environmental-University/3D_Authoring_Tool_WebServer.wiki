@@ -14,18 +14,18 @@
 
 | | |
 | :-- | :--|
-| **Annotations** |
-| **Grabbables** |
-| **Highlights** |
-| **Slots** |
+| **Annotations** | Contains all annotation scripts for adding additional content for the exhibits. |
+| **Grabbables** | Defines the grabbable component and associated functionality (clickable and door). |
+| **Highlights** | Scripts used to allow for highlighting (outlining) authorable and annotations. |
+| **Slots** | Assorted scripts related to the placement mechanics used in the phylogenetic tree prefabs (Not currently used). |
 
 ## Player  
 
 | **PC** | |
 | :-- | :-- |
-| **Desktop_UI** |
-| **Instructions_PC** |
-| **Player_PC** |
+| **Desktop_UI** | UI for login, authoring, visiting scenes, etc. |
+| **Instructions_PC** | Tutorial for controller the player in the room. |
+| **Player_PC** | Player controller for desktop. |
 
 **AlwaysFaceCamera:** Script used for annotations to have their panel face the player always.
 
@@ -41,6 +41,7 @@ Contains all the singleton managers, base class, and web server interfacing for 
 | **ScrutinyMono** | Base class for authorables and annotations. |
 
 ## Underwater  
+Not current used. Contains the underwater experience and water surface scripts.
 
 ## Utils  
 Third-party scripts not part of major asset package.
