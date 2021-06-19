@@ -26,7 +26,7 @@
 ![](https://i.imgur.com/k8GBLn9.png)  
 ![](https://i.imgur.com/h4k9P2o.png)  
   
-## bluebackgroundcolor  
+## Background
 ![](https://i.imgur.com/DYgoNDE.png)  
   
 ## AuthoringUI  
