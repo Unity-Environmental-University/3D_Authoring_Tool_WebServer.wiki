@@ -28,6 +28,8 @@
 | **PC_Player** | Player controller for desktop. |
 
 **AlwaysFaceCamera:** Script used for annotations to have their panel face the player always.
+**Player:** Platform agnostic interface for the player.
+**UI_Platform:** Platform agnostic interface for UI.
 
 ## Scrutiny  
 Contains all the singleton managers, base class, and web server interfacing for the application.
