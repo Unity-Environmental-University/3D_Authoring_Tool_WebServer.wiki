@@ -16,6 +16,7 @@
 
 | Subdirectory | Description |  
 | :-- | :-- |  
+| '/createUser' | Creates a user account entry. |
 | `/feedback` | Handle user feedback. |
 | `/modelrequest` | Handle a request by user for a model to be added. |
 | `/login` | Provide user id and email for the associated credentials. |
