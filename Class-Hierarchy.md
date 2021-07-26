@@ -47,7 +47,10 @@ ScrutinyMono:
 SlotGroup:
 * PhylogeneticTree
 
-UCS.Monobehavior
+MonoBehavior
+* RoomSelectionHover
+
+UCS.MonoBehavior
 * AlwaysFaceCamera
 * Authoring_UI
 * Authoring_UI_Section
