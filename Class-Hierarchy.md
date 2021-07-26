@@ -35,11 +35,11 @@ Object:
 * JsonUtils
 
 ScrutinyMono:
-* AnnotationFrame
 * AuthorableModel
 * AuthorableRoom
 * AuthorableScene
 * Annotation
+* ModelAnnotations
 
 UCS.Monobehavior
 * AlwaysFaceCamera
