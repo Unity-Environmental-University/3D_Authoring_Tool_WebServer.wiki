@@ -9,12 +9,6 @@ Authoring_UI_Section:
 * Preview_UI
 * RoomEdit_UI
 
-Grabbable_PC
-* Clickable_PC
-* GrabbleAnnotation_PC
-* GrabbleSlot_PC
-* GrabbleSlotItem_PC
-
 Highlight
 * HighlightMovableModel
 
@@ -34,12 +28,24 @@ Movable:
 Object:
 * JsonUtils
 
+PC_Grabbable
+* PC_Clickable
+* PC_GrabbleAnnotation
+* PC_GrabbleSlot
+* PC_GrabbleSlotItem
+
+Player
+* PC_Player
+
 ScrutinyMono:
 * AuthorableModel
 * AuthorableRoom
 * AuthorableScene
 * Annotation
 * ModelAnnotations
+
+SlotGroup:
+* PhylogeneticTree
 
 UCS.Monobehavior
 * AlwaysFaceCamera
@@ -48,14 +54,13 @@ UCS.Monobehavior
 * Desktop_UI
 * Door
 * FreeRotatable
-* Grabbable_PC
+* PC_Grabbable
 * Highlight
-* Instructions_PC
+* PC_Instructions
 * Movable
-* Player_PC
+* PC_Player
 * RoomButton
 * Rotatable
-* PhylogeneticTree
 * ScrutinyMono
 * Slot
 * SlotGroup
@@ -64,10 +69,11 @@ UCS.Monobehavior
 * UnderwaterExperience
 * WaterSurface
 
-UCS.SceneSingleton:
+UCS.TSceneSingleton:
 * Library
 * Manager
 * ParseClient
+* Player
 * User
 
 UnityEngine.MonoBehavior
