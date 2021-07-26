@@ -21,6 +21,15 @@ JsonBase:
 * SceneJson
 * TextAnnotationJson
 
+MonoBehavior
+* FormCancel
+* FormClear
+* gmail_TMP
+* mono_gmail
+* PrefabLightmapData
+* RoomSelectionHover
+* SmoothMouseLook
+
 Movable:
 * MovableAnnotation
 * MovableModel
@@ -47,9 +56,6 @@ ScrutinyMono:
 SlotGroup:
 * PhylogeneticTree
 
-MonoBehavior
-* RoomSelectionHover
-
 UCS.MonoBehavior
 * AlwaysFaceCamera
 * Authoring_UI
@@ -69,15 +75,29 @@ UCS.MonoBehavior
 * SlotGroup
 * SlotItem
 * TextureScroll (Thirdparty)
+* UI_Authoring_Section
+* UI_CreateAccount
 * UnderwaterExperience
 * WaterSurface
 
-UCS.TSceneSingleton:
+UCS.SceneSingleton:
 * Library
 * Manager
 * ParseClient
 * Player
+* UI_AnnotationsEdit
+* UI_Authoring
+* UI_AuthoringMenu
+* UI_Feedback
+* UI_Login
+* UI_Platform
+* UI_Preview
+* UI_RoomEdit
+* UI_TopMenuBar
 * User
+
+UI_Platform
+* UI_Desktop
 
 UnityEngine.MonoBehavior
 * PrefabLightmapData (Thirdparty)
