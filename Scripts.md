@@ -23,9 +23,9 @@
 
 | **PC** | |
 | :-- | :-- |
-| **Desktop_UI** | UI for login, authoring, visiting scenes, etc. |
-| **Instructions_PC** | Tutorial for controller the player in the room. |
-| **Player_PC** | Player controller for desktop. |
+| **UI_Desktop** | UI for login, authoring, visiting scenes, etc. |
+| **PC_Instructions** | Tutorial for controller the player in the room. |
+| **PC_Player** | Player controller for desktop. |
 
 **AlwaysFaceCamera:** Script used for annotations to have their panel face the player always.
 
