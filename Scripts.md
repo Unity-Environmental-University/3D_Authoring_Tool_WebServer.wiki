@@ -55,6 +55,3 @@ Third-party scripts not part of major asset package.
 | **PrefabLightmapData** | Used to bake lightmap data into prefabs instead of a scene. |
 | **SmoothMouseLook** | Used with Instructions_PC, directs the players mouse to the targets setup in scripts. |
 | **TextureScroll** | Not used. |
-
-## All Current Scripts in Directory Layout:
-![](https://i.imgur.com/bDn54Lv.png)
